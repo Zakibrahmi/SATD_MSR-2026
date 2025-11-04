@@ -1,0 +1,328 @@
+comment,url,sha,author,coauthors
+ 50ms buffer ,https://github.com/openai/openai-agents-js/blob/702cb9464daa17fc31be09934ac140f357d50f07/packages%2Fagents-extensions%2Fsrc%2FTwilioRealtimeTransport.ts,702cb9464daa17fc31be09934ac140f357d50f07,Dominik Kundel,[]
+ Defensive: check if history and lastAgent exist,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/examples%2Fcustomer-service%2Findex.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ the OpenAI Realtime API.,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/examples%2Fdocs%2Fextensions%2Ftwilio-basic.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ @ts-expect-error - this is not defined,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/examples%2Fdocs%2Fextensions%2Ftwilio-basic.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ The New York Giants are reportedly pursuing quarterback Aaron Rodgers after his ...,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/examples%2Ftools%2Fweb-search.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+" While this array usually must not be undefined,
+ we've added this check to prevent unexpected runtime errors like https://github.com/openai/openai-agents-js/issues/138",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-core%2Fsrc%2Frun.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+" When initializing an agent without model name, the model property is set to an empty string. So,
+ * agentModel === '' & runConfigModel exists, runConfigModel will be used
+ * agentModel is set, the agentModel will be used over runConfigModel",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-core%2Fsrc%2Frun.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ any truthy value,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-core%2Fsrc%2Frun.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+" The type does not allow undefined, but it could happen runtime",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-core%2Fsrc%2Fusage.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+" The type does not allow undefined, but it could happen runtime",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-core%2Fsrc%2Fusage.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ 1 + 4,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-core%2Ftest%2Fusage.test.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ 2 + 7,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-core%2Ftest%2Fusage.test.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+"*
+  * The options for the Twilio Realtime Transport Layer.
+      * The websocket that is receiving messages from Twilio's Media Streams API. Typically the
+      * connection gets passed into your request handler when running your WebSocket server.
+      ",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-extensions%2Fsrc%2FTwilioRealtimeTransport.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+"*
+  * ```
+  ",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-extensions%2Fsrc%2FTwilioRealtimeTransport.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ listen to Twilio messages as quickly as possible,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-extensions%2Fsrc%2FTwilioRealtimeTransport.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ keeping track of what the last chunk was that the user heard fully,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-extensions%2Fsrc%2FTwilioRealtimeTransport.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ eslint-disable-next-line @typescript-eslint/no-require-imports,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-extensions%2Ftest%2FTwilioRealtimeTransport.test.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ @ts-expect-error - we're making the node event emitter compatible with the browser event emitter,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-extensions%2Ftest%2FTwilioRealtimeTransport.test.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ @ts-expect-error - we're making the node event emitter compatible with the browser event emitter,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-extensions%2Ftest%2Findex.test.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ for backward compatibility,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ place here to prioritize the below fields,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ for backward compatibility,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ place here to prioritize the below fields,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ for backward compatibility,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ place here to prioritize the below fields,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ for backward compatibility,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ place here to prioritize the below fields,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ place here to prioritize the below fields,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+" output, which can be a large text string, is optional here, so we don't include it
+ output: item.output,",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ place here to prioritize the below fields,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ place here to prioritize the below fields,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-openai%2Fsrc%2FopenaiResponsesModel.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+" browsers and workerd should use the protocols argument, node should use the headers argument",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-realtime%2Fsrc%2FopenaiRealtimeWebsocket.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ Auth,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-realtime%2Fsrc%2FopenaiRealtimeWebsocket.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ Handle completed user transcription events,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-realtime%2Fsrc%2FrealtimeSession.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+"*
+  ",https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-realtime%2Fsrc%2Futils.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+ Merge transcript into placeholder input_audio message,https://github.com/openai/openai-agents-js/blob/c93db514119486627792e3aedd1fd6ce986ba28c/packages%2Fagents-realtime%2Fsrc%2Futils.ts,c93db514119486627792e3aedd1fd6ce986ba28c,Dominik Kundel,[]
+" this always exists but marked as optional for early version compatibility; when releasing 1.0, we can remove the nullable and optional",https://github.com/openai/openai-agents-js/blob/408e4cbacbe492928dc9a5d54682bd38d10f1000/packages%2Fagents-core%2Fsrc%2FrunState.ts,408e4cbacbe492928dc9a5d54682bd38d10f1000,Kazuhiro Sera,[]
+ HostedMCPTool,https://github.com/openai/openai-agents-js/blob/408e4cbacbe492928dc9a5d54682bd38d10f1000/packages%2Fagents-core%2Fsrc%2FrunState.ts,408e4cbacbe492928dc9a5d54682bd38d10f1000,Kazuhiro Sera,[]
+"*
+  * Minimal REST controller exposing the core analysis pipeline.
+  *
+ * <p>This endpoint accepts a FASTA file via multipart POST and returns the printed analysis output
+ * as JSON lines. It allows scripting the analyzer from languages like Python or R without
+ * interacting with the GUI.
+  ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6cb03b428a355036416e5f18a8e4605d79936469/src%2Fmain%2Fjava%2FDNAnalyzer%2Fserver%2FApiController.java,6cb03b428a355036416e5f18a8e4605d79936469,deepsource-autofix[bot],[]
+* Utility class to detect sequence file formats. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/0775f038ec26141f10e0b220ee9c306ea4ddf220/src%2Fmain%2Fjava%2FDNAnalyzer%2Fio%2FFormatSniffer.java,0775f038ec26141f10e0b220ee9c306ea4ddf220,deepsource-autofix[bot],[]
+"*
+   * Detect the sequence file format by inspecting the first 2KB of the file. Falls back to
+   * extension-based detection using Apache Commons IO utilities.
+   *
+   * @param file the file to inspect
+   * @return detected FileFormat
+   * @throws IOException on read errors
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/0775f038ec26141f10e0b220ee9c306ea4ddf220/src%2Fmain%2Fjava%2FDNAnalyzer%2Fio%2FFormatSniffer.java,0775f038ec26141f10e0b220ee9c306ea4ddf220,deepsource-autofix[bot],[]
+ type: ignore[attr-defined],https://github.com/modelcontextprotocol/python-sdk/blob/62e2be3164b2f2493016d160d2494e9217218cce/src%2Fmcp%2Fshared%2Ftaskgroup.py,62e2be3164b2f2493016d160d2494e9217218cce,jhaoming-oai,[]
+ Validate expiration,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+ Confirm the subscription is active for more than 7 days,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/4b6da7e327124fcde1e4c3a7ec028d1007de9cb5/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,4b6da7e327124fcde1e4c3a7ec028d1007de9cb5,Fouad Matin,[]
+" Validate subscription expiration; if expired, attempt token-exchange for a fresh ID token",https://github.com/openai/codex/blob/9f9339cab5d017a7da8389cae7f2806409d3bbcd/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,9f9339cab5d017a7da8389cae7f2806409d3bbcd,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/9f9339cab5d017a7da8389cae7f2806409d3bbcd/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,9f9339cab5d017a7da8389cae7f2806409d3bbcd,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/9f9339cab5d017a7da8389cae7f2806409d3bbcd/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,9f9339cab5d017a7da8389cae7f2806409d3bbcd,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/9f9339cab5d017a7da8389cae7f2806409d3bbcd/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,9f9339cab5d017a7da8389cae7f2806409d3bbcd,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/9f9339cab5d017a7da8389cae7f2806409d3bbcd/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,9f9339cab5d017a7da8389cae7f2806409d3bbcd,Fouad Matin,[]
+ Confirm the subscription is active for more than 7 days,https://github.com/openai/codex/blob/9f9339cab5d017a7da8389cae7f2806409d3bbcd/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,9f9339cab5d017a7da8389cae7f2806409d3bbcd,Fouad Matin,[]
+ Try to load existing auth file if present,https://github.com/openai/codex/blob/26e6735f1474f8d2709291811067bdefb68ea6fc/codex-cli%2Fsrc%2Fcli.tsx,26e6735f1474f8d2709291811067bdefb68ea6fc,Fouad Matin,[]
+" Validate ID token expiration; if expired, attempt token-exchange for a fresh ID token",https://github.com/openai/codex/blob/26e6735f1474f8d2709291811067bdefb68ea6fc/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,26e6735f1474f8d2709291811067bdefb68ea6fc,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/26e6735f1474f8d2709291811067bdefb68ea6fc/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,26e6735f1474f8d2709291811067bdefb68ea6fc,Fouad Matin,[]
+" Validate ID token expiration; if expired, attempt token-exchange for a fresh ID token",https://github.com/openai/codex/blob/2cbda331a2d7c6c4077c6f667ab540b1d7d7f617/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,2cbda331a2d7c6c4077c6f667ab540b1d7d7f617,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/2cbda331a2d7c6c4077c6f667ab540b1d7d7f617/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,2cbda331a2d7c6c4077c6f667ab540b1d7d7f617,Fouad Matin,[]
+ Ensure the API key is available as an environment variable for legacy code,https://github.com/openai/codex/blob/7beba4dda59726cef17369023b70826f424f33c1/codex-cli%2Fsrc%2Fcli.tsx,7beba4dda59726cef17369023b70826f424f33c1,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/7beba4dda59726cef17369023b70826f424f33c1/codex-cli%2Fsrc%2Fcli.tsx,7beba4dda59726cef17369023b70826f424f33c1,Fouad Matin,[]
+" Validate idToken expiration
+ if expired, attempt token-exchange for a fresh idToken",https://github.com/openai/codex/blob/7beba4dda59726cef17369023b70826f424f33c1/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,7beba4dda59726cef17369023b70826f424f33c1,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/7beba4dda59726cef17369023b70826f424f33c1/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,7beba4dda59726cef17369023b70826f424f33c1,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/7beba4dda59726cef17369023b70826f424f33c1/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,7beba4dda59726cef17369023b70826f424f33c1,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/7beba4dda59726cef17369023b70826f424f33c1/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,7beba4dda59726cef17369023b70826f424f33c1,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/7beba4dda59726cef17369023b70826f424f33c1/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,7beba4dda59726cef17369023b70826f424f33c1,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/06a9bee22e642f20efcba680bc92abc3fa4f0785/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,06a9bee22e642f20efcba680bc92abc3fa4f0785,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/d2504cc484e7cdd009cda3e2d4d628024ee42221/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,d2504cc484e7cdd009cda3e2d4d628024ee42221,Fouad Matin,[]
+ eslint-disable-next-line no-console,https://github.com/openai/codex/blob/d2504cc484e7cdd009cda3e2d4d628024ee42221/codex-cli%2Fsrc%2Futils%2Fget-api-key.tsx,d2504cc484e7cdd009cda3e2d4d628024ee42221,Fouad Matin,[]
+* Global alignment utilities using dynamic programming. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/bdaecc795e0f041d24463bfb43b41272f62506a5/src%2Fmain%2Fjava%2FDNAnalyzer%2Futils%2Falignment%2FSequenceAligner.java,bdaecc795e0f041d24463bfb43b41272f62506a5,deepsource-autofix[bot],[]
+* Result of an alignment. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/bdaecc795e0f041d24463bfb43b41272f62506a5/src%2Fmain%2Fjava%2FDNAnalyzer%2Futils%2Falignment%2FSequenceAligner.java,bdaecc795e0f041d24463bfb43b41272f62506a5,deepsource-autofix[bot],[]
+"*
+   * Align two sequences with default scoring parameters.
+   *
+   * @param seq1 first sequence
+   * @param seq2 second sequence
+   * @return alignment result
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/bdaecc795e0f041d24463bfb43b41272f62506a5/src%2Fmain%2Fjava%2FDNAnalyzer%2Futils%2Falignment%2FSequenceAligner.java,bdaecc795e0f041d24463bfb43b41272f62506a5,deepsource-autofix[bot],[]
+* Needleman-Wunsch global alignment. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/bdaecc795e0f041d24463bfb43b41272f62506a5/src%2Fmain%2Fjava%2FDNAnalyzer%2Futils%2Falignment%2FSequenceAligner.java,bdaecc795e0f041d24463bfb43b41272f62506a5,deepsource-autofix[bot],[]
+"*
+   * Needleman-Wunsch global alignment with affine gap penalties.
+   *
+   * @param seq1 first sequence
+   * @param seq2 second sequence
+   * @param match match score
+   * @param mismatch mismatch score
+   * @param gapOpen gap opening penalty (negative)
+   * @param gapExtend gap extension penalty (negative)
+   * @return alignment result
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/bdaecc795e0f041d24463bfb43b41272f62506a5/src%2Fmain%2Fjava%2FDNAnalyzer%2Futils%2Falignment%2FSequenceAligner.java,bdaecc795e0f041d24463bfb43b41272f62506a5,deepsource-autofix[bot],[]
+* Data class representing an open reading frame. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FOpenReadingFrame.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+ * Analyzes DNA sequences to identify potential reading frames and genes. This class implements
+ * rigorous scientific methods for DNA sequence analysis, including statistical validation and error
+ * checking.
+ *
+ * <p>References: 1. Watson, J. D., et al. (2008). Molecular Biology of the Gene, 6th Edition 2.
+ * Mount, D. W. (2004). Bioinformatics: Sequence and Genome Analysis
+ *
+  * @version 2.0
+  * @since 1.0
+  ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+ Scientific constants,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+ 45% minimum GC content,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+ 60% maximum GC content,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+ Minimum gene length in base pairs,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Analyzes a DNA sequence to identify potential reading frames and genes. Implements rigorous
+   * validation and statistical analysis.
+   *
+   * @param sequence The DNA sequence to analyze
+   * @param minLength Minimum length for potential genes
+   * @return List of identified reading frames
+   * @throws IllegalArgumentException if sequence is invalid or parameters are out of range
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+ Analyze in both forward and reverse directions,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Find open reading frames and translate them to amino acid sequences.
+   *
+   * @param sequence DNA sequence to analyze
+   * @param minLength Minimum ORF length
+   * @return List of open reading frames
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Validates input parameters against scientific criteria.
+   *
+   * @param sequence DNA sequence to validate
+   * @param minLength Minimum length parameter to validate
+   * @throws IllegalArgumentException if parameters don't meet criteria
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Calculates GC content of a DNA sequence.
+   *
+   * @param sequence DNA sequence
+   * @return GC content as a ratio
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Analyzes sequence in a specific direction to identify reading frames.
+   *
+   * @param sequence DNA sequence
+   * @param minLength Minimum length criteria
+   * @param forward Direction of analysis
+   * @param readingFrames List to store found reading frames
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Finds potential genes in a given reading frame.
+   *
+   * @param sequence DNA sequence
+   * @param frame Reading frame offset
+   * @param minLength Minimum gene length
+   * @return List of potential genes
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+ 95% confidence threshold,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+* Checks if a codon is a start codon (ATG). ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Finds the next stop codon in the sequence.
+   *
+   * @param sequence DNA sequence
+   * @param start Starting position
+   * @return Position of stop codon or -1 if not found
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+"*
+   * Generates the reverse complement of a DNA sequence.
+   *
+   * @param sequence DNA sequence
+   * @return Reverse complement sequence
+   ",https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+* Returns the complement of a DNA base. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Fcore%2Freadingframe%2FReadingFrameAnalyzer.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+* Utility to translate DNA codons to amino acid single-letter codes. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Futils%2Fprotein%2FCodonTranslator.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+* Translate a DNA sequence into amino acid single-letter codes. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Fmain%2Fjava%2FDNAnalyzer%2Futils%2Fprotein%2FCodonTranslator.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+ Met-Glu,https://github.com/VerisimilitudeX/DNAnalyzer/blob/6429390aca298bcdefa3468f48c9de4d7be5ffa9/src%2Ftest%2Fjava%2FDNAnalyzer%2Futils%2Fprotein%2FCodonTranslatorTest.java,6429390aca298bcdefa3468f48c9de4d7be5ffa9,deepsource-autofix[bot],[]
+	else \,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/Makefile,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"		echo ""Python virtual environment (.venv) already exists.""; \",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/Makefile,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+	fi,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/Makefile,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+	else \,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/Makefile,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"		echo ""Warning: frontend/.env.example not found. Cannot create frontend/.env.local.""; \",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/Makefile,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+	fi,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/Makefile,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# Example agent_config.yaml
+#
+# This file allows you to set default configurations for the agent,
+# such as the LLM client, model name, and provider-specific options.
+# These settings can often be overridden by command-line arguments.",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# llm_client: Specifies the LLM backend to use.
+# Options: ""anthropic-direct"", ""openai-direct"", ""openrouter-direct""
+# If commented out or not provided, the client may be inferred from the model_name.",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# model_name: Specifies the exact model string for the chosen client.
+# Make sure this model is available for the selected llm_client.
+# Example: ""anthropic/claude-3.5-sonnet-20240620"", ""openai/gpt-4o"", ""deepseek/deepseek-r1-0528:free""",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# provider_options: A dictionary where keys are llm_client names and
+# values are dictionaries of options specific to that provider.
+# These options are passed to the LLM client during its initialization.",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# thinking_tokens: Number of tokens to allocate for ""thinking"" prompts (Anthropic specific).
+# This can help the model generate intermediate thoughts before the final answer.",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# project_id: Your Google Cloud Project ID (if using Anthropic via Vertex AI).
+# region: Your Google Cloud Region (e.g., ""us-east5"") (if using Anthropic via Vertex AI).
+# anthropic_api_key: Your Anthropic API key (if using direct Anthropic API).
+# temperature: Default temperature for Anthropic models (e.g., 0.7).
+# top_k: Default top_k for Anthropic models.
+# top_p: Default top_p for Anthropic models.
+# extra_body: For any other parameters specific to Anthropic client's extra_body.
+#   custom_param: value",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# api_key: Your OpenAI API key (can also be set via OPENAI_API_KEY env var).
+# base_url: Custom base URL for OpenAI compatible APIs (can also be set via OPENAI_BASE_URL env var).
+# temperature: Default temperature for OpenAI models.
+# top_p: Default top_p for OpenAI models.
+# specific_openai_param: value # Example for other OpenAI specific params",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# openrouter_api_key: Your OpenRouter API key (can also be set via OPENROUTER_API_KEY env var).
+# openrouter_base_url: Custom base URL for OpenRouter (can also be set via OPENROUTER_BASE_URL env var).
+# temperature: Default temperature for models via OpenRouter.
+# top_p: Default top_p for models via OpenRouter.
+# default_headers: Override or add custom HTTP headers for OpenRouter requests.
+#   X-My-Custom-Header: ""custom_value""
+# specific_openrouter_param: value # Example for other OpenRouter specific params
+# Example custom option for OpenRouter",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# workspace: Default path to the agent's workspace directory.
+# workspace: ""./my_agent_workspace""",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# needs_permission: If true, the agent will ask for user permission before executing tools.
+# needs_permission: true",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+"# context_manager: Type of context manager (""file-based"" or ""standard"").
+# context_manager: ""file-based""",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/agent_config.yaml,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Make sure this is a key in MODEL_CAPABILITIES,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+" MODEL_CAPABILITIES
+ Defines properties for various models, including their provider,
+ tool support, and context window size.
+
+ - provider: Identifier for the LLM client (e.g., 'openrouter-direct', 'anthropic-direct').
+ - supports_tools: Boolean indicating if the model supports tool usage.
+ - context_window: Integer representing the model's context window size in tokens.
+                   (Note: These are approximate values and might vary or change.)
+ - description: Optional string for a brief model description.",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+" --- Anthropic Direct Models (Example) ---
+ ""claude-3-opus-20240229"": { # Example if directly using Anthropic
+     ""provider"": ""anthropic-direct"",
+     ""supports_tools"": True,
+     ""context_window"": 200000,
+     ""description"": ""Anthropic's most powerful model.""
+ },
+ ""claude-3.5-sonnet-20240620"": { # Example for direct Anthropic
+ ""provider"": ""anthropic-direct"",
+ ""supports_tools"": True,
+ ""context_window"": 200000,
+ ""description"": ""Anthropic's Claude 3.5 Sonnet model.""
+ },
+ --- OpenAI Direct Models (Examples) ---",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+" Assuming same as gpt-4o, verify",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Often an alias for a recent gpt-4-turbo snapshot,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Hypothetical future model names from old map,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Hypothetical future model names from old map,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Hypothetical future model names from old map - gpt-3.5 based,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Hypothetical future model names from old map,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Hypothetical future model names from old map,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+" Educated guess for a ""nano""",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Hypothetical future model names from old map - gpt-3.5 based,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Alias for gpt-4o,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ --- OpenRouter Proxied Models (Derived from old MODEL_TO_PROVIDER_MAP) ---,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ DEFAULT_MODEL,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Assumption for R1 series,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ GPT-4o Mini equivalent,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+" Qwen models vary, 32k-128k+",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Chimera likely tool-supporting Deepseek variant,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Special version with thinking,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Generic R1,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Older GPT-4 variant,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ GPT-3.5 Turbo,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ GPT-4o Mini,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Older GPT-4 Mini variant,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Older GPT-4 Nano variant,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Educated guess,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Grok models are large,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Llama 4 likely large,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ V3 likely large,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Gemini 1.5/2.5 have very large context windows,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ GPT-3.5 Turbo Mini (higher quality variant),https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ GPT-3.5 Turbo Mini,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Or 4k/8k if older variant,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Distilled models might have smaller context,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ General chat models might vary,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Gemini Flash,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Flash also has large context,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Future dated GPT-4o,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Qwen Coder,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Haiku,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Llama 3.1 uses 128k,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+" Or 128k, Mixtral varies",https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Older PaLM-2,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Likely Claude 3 Opus,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Likely Claude 3.5 Sonnet or Claude 3 Sonnet,https://github.com/Intelligent-Internet/ii-agent/blob/4a8b88713d19c7af2238fa43c6996b2d431bcc51/src%2Fii_agent%2Futils%2Fconstants.py,4a8b88713d19c7af2238fa43c6996b2d431bcc51,google-labs-jules[bot],[]
+ Using a valid structure for rubricPrompt as per type definition,https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+ purposely passing an invalid type,https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+ options is undefined,https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+ Additional edge case: rubricPrompt is an empty object,https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+ rubricPrompt as empty array of objects (valid for type),https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+ Additional: assertion.value and test.options.rubricPrompt are both undefined,https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+ options is undefined,https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+" New test: rubricPrompt is a plain object (not an array), should stringify as object",https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+" New test: renderedValue is an array (should be allowed, since typeof [] === 'object')",https://github.com/promptfoo/promptfoo/blob/79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f/test%2Fassertions%2FllmRubric.test.ts,79b6da51d9684a1e47bd7c8cc38c9f49a4eb056f,gru-agent[bot],['gru-agent[bot]']
+ pragma: no cover - optional dependency,https://github.com/briangu/klongpy/blob/e869f28a614e328a284faed91d0654cc6a9c9846/klongpy%2Fbackends%2Ftorch_backend.py,e869f28a614e328a284faed91d0654cc6a9c9846,Brian Guarraci,[]
+* Simple POJO holding results of a DNA analysis. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/4ab363bbe386213fcb141d0b101a3148927c2a9c/src%2Fmain%2Fjava%2FDNAnalyzer%2Freport%2FAnalysisResult.java,4ab363bbe386213fcb141d0b101a3148927c2a9c,deepsource-autofix[bot],[]
+* Utility for generating interactive HTML reports using FreeMarker. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/4ab363bbe386213fcb141d0b101a3148927c2a9c/src%2Fmain%2Fjava%2FDNAnalyzer%2Freport%2FReportGenerator.java,4ab363bbe386213fcb141d0b101a3148927c2a9c,deepsource-autofix[bot],[]
+* Generate an HTML report for the provided analysis result. ,https://github.com/VerisimilitudeX/DNAnalyzer/blob/4ab363bbe386213fcb141d0b101a3148927c2a9c/src%2Fmain%2Fjava%2FDNAnalyzer%2Freport%2FReportGenerator.java,4ab363bbe386213fcb141d0b101a3148927c2a9c,deepsource-autofix[bot],[]

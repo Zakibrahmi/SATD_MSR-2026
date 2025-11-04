@@ -1,0 +1,612 @@
+[
+    {
+        "hash": "f9fe4392942d73ab81c0943538c1326167e5e15b",
+        "msg": "Bump buf.build/gen/go/bufbuild/registry/protocolbuffers/go (#4039)",
+        "author": "dependabot[bot]",
+        "coauthors": [
+            "dependabot[bot]"
+        ],
+        "date": "2025-10-08T22:17:03+01:00",
+        "files": [
+            {
+                "path": "go.mod",
+                "language": "Unknown",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "// indirect",
+                        "start_line": 54,
+                        "end_line": 54,
+                        "path": "go.mod",
+                        "old_comment": "// indirect",
+                        "old_start_line": 54,
+                        "old_end_line": 54,
+                        "old_path": "go.mod",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/f9fe4392942d73ab81c0943538c1326167e5e15b/go.mod#L54",
+                        "old_url": "https://github.com/bufbuild/buf/blob/24d2185e56e5b638225066ecb9c40b06b25740de/go.mod#L54"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "106d2653183a84ceac4738170483a0251bc635cd",
+        "msg": "Release v1.58.0 (#4044)",
+        "author": "buf-release-bot[bot]",
+        "coauthors": [],
+        "date": "2025-10-09T18:23:13+01:00",
+        "files": [
+            {
+                "path": "private/buf/bufcli/bufcli.go",
+                "language": "Go",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "start_line": 1,
+                        "end_line": 13,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "old_start_line": 1,
+                        "old_end_line": 13,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/106d2653183a84ceac4738170483a0251bc635cd/private/buf/bufcli/bufcli.go#L1-L13",
+                        "old_url": "https://github.com/bufbuild/buf/blob/f9fe4392942d73ab81c0943538c1326167e5e15b/private/buf/bufcli/bufcli.go#L1-L13"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": " Version is the CLI version of buf.",
+                        "start_line": 17,
+                        "end_line": 17,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Version is the CLI version of buf.",
+                        "old_start_line": 17,
+                        "old_end_line": 17,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/106d2653183a84ceac4738170483a0251bc635cd/private/buf/bufcli/bufcli.go#L17",
+                        "old_url": "https://github.com/bufbuild/buf/blob/f9fe4392942d73ab81c0943538c1326167e5e15b/private/buf/bufcli/bufcli.go#L17"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "6d91d814f8e53cc700920f912c08ecfbde93f3c6",
+        "msg": "Return to development (#4045)",
+        "author": "buf-release-bot[bot]",
+        "coauthors": [
+            "emcfarlane"
+        ],
+        "date": "2025-10-09T19:11:07+01:00",
+        "files": [
+            {
+                "path": "private/buf/bufcli/bufcli.go",
+                "language": "Go",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "start_line": 1,
+                        "end_line": 13,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "old_start_line": 1,
+                        "old_end_line": 13,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/6d91d814f8e53cc700920f912c08ecfbde93f3c6/private/buf/bufcli/bufcli.go#L1-L13",
+                        "old_url": "https://github.com/bufbuild/buf/blob/106d2653183a84ceac4738170483a0251bc635cd/private/buf/bufcli/bufcli.go#L1-L13"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": " Version is the CLI version of buf.",
+                        "start_line": 17,
+                        "end_line": 17,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Version is the CLI version of buf.",
+                        "old_start_line": 17,
+                        "old_end_line": 17,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/6d91d814f8e53cc700920f912c08ecfbde93f3c6/private/buf/bufcli/bufcli.go#L17",
+                        "old_url": "https://github.com/bufbuild/buf/blob/106d2653183a84ceac4738170483a0251bc635cd/private/buf/bufcli/bufcli.go#L17"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "6ef2cb3be9a3d7330fc8c1e5febe914d54c9234f",
+        "msg": "Make upgrade (#4054)",
+        "author": "buf-release-bot[bot]",
+        "coauthors": [
+            "github-actions[bot]",
+            "Edward McFarlane"
+        ],
+        "date": "2025-10-13T17:20:34+01:00",
+        "files": [
+            {
+                "path": "go.mod",
+                "language": "Unknown",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "// indirect",
+                        "start_line": 54,
+                        "end_line": 54,
+                        "path": "go.mod",
+                        "old_comment": "// indirect",
+                        "old_start_line": 54,
+                        "old_end_line": 54,
+                        "old_path": "go.mod",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/6ef2cb3be9a3d7330fc8c1e5febe914d54c9234f/go.mod#L54",
+                        "old_url": "https://github.com/bufbuild/buf/blob/bfcc2e63d1720567fc8ad8e610afbb7f1d03fe1e/go.mod#L54"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "2950b70ddc69dae65e49ad1b12a134dc52f9f73a",
+        "msg": "Update CI tools (#4076)",
+        "author": "Edward McFarlane",
+        "coauthors": [
+            "dependabot[bot]"
+        ],
+        "date": "2025-10-17T23:45:30+01:00",
+        "files": [
+            {
+                "path": ".github/workflows/back-to-development.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "modified",
+                        "comment": "# v2.1.4",
+                        "start_line": 13,
+                        "end_line": 13,
+                        "path": ".github/workflows/back-to-development.yaml",
+                        "old_comment": "# v2.1.1",
+                        "old_start_line": 13,
+                        "old_end_line": 13,
+                        "old_path": ".github/workflows/back-to-development.yaml",
+                        "similarity": 0.875,
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/back-to-development.yaml#L13",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/back-to-development.yaml#L13"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/buf-binary-size.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "start_line": 8,
+                        "end_line": 9,
+                        "path": ".github/workflows/buf-binary-size.yaml",
+                        "old_comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "old_start_line": 8,
+                        "old_end_line": 9,
+                        "old_path": ".github/workflows/buf-binary-size.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/buf-binary-size.yaml#L8-L9",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/buf-binary-size.yaml#L8-L9"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/build-and-draft-release.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "modified",
+                        "comment": "# v2.1.4",
+                        "start_line": 23,
+                        "end_line": 23,
+                        "path": ".github/workflows/build-and-draft-release.yaml",
+                        "old_comment": "# v2.1.1",
+                        "old_start_line": 23,
+                        "old_end_line": 23,
+                        "old_path": ".github/workflows/build-and-draft-release.yaml",
+                        "similarity": 0.875,
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/build-and-draft-release.yaml#L23",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/build-and-draft-release.yaml#L23"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# The head ref looks like release/v1.0.0, and we need to trim the string up to the `/v`.",
+                        "start_line": 18,
+                        "end_line": 18,
+                        "path": ".github/workflows/build-and-draft-release.yaml",
+                        "old_comment": "# The head ref looks like release/v1.0.0, and we need to trim the string up to the `/v`.",
+                        "old_start_line": 18,
+                        "old_end_line": 18,
+                        "old_path": ".github/workflows/build-and-draft-release.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/build-and-draft-release.yaml#L18",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/build-and-draft-release.yaml#L18"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/ci.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "start_line": 8,
+                        "end_line": 9,
+                        "path": ".github/workflows/ci.yaml",
+                        "old_comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "old_start_line": 8,
+                        "old_end_line": 9,
+                        "old_path": ".github/workflows/ci.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/ci.yaml#L8-L9",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/ci.yaml#L8-L9"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# https://github.com/golangci/golangci-lint-action#caching-internals includes an interval number in the cache\n# key, however we update our go modules at least once weekly so we shouldn't need that.",
+                        "start_line": 39,
+                        "end_line": 40,
+                        "path": ".github/workflows/ci.yaml",
+                        "old_comment": "# https://github.com/golangci/golangci-lint-action#caching-internals includes an interval number in the cache\n# key, however we update our go modules at least once weekly so we shouldn't need that.",
+                        "old_start_line": 39,
+                        "old_end_line": 40,
+                        "old_path": ".github/workflows/ci.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/ci.yaml#L39-L40",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/ci.yaml#L39-L40"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# This job only runs when\n# 1. The previous lint and test jobs have completed successfully\n# 2. The repository is not a fork, i.e. it will only run on the official bufbuild/buf\n# 3. The workflow run is trigged by main branch OR a tag with v prefix\n# See https://github.com/bufbuild/buf/pull/289/files#r596207623 for the discussion",
+                        "start_line": 78,
+                        "end_line": 82,
+                        "path": ".github/workflows/ci.yaml",
+                        "old_comment": "# This job only runs when\n# 1. The previous lint and test jobs have completed successfully\n# 2. The repository is not a fork, i.e. it will only run on the official bufbuild/buf\n# 3. The workflow run is trigged by main branch OR a tag with v prefix\n# See https://github.com/bufbuild/buf/pull/289/files#r596207623 for the discussion",
+                        "old_start_line": 78,
+                        "old_end_line": 82,
+                        "old_path": ".github/workflows/ci.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/ci.yaml#L78-L82",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/ci.yaml#L78-L82"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# qemu is used when executing things like `apk` in the final build\n# stage which must execute on the target platform. We currently do\n# not have any CGO and care should be taken in the Dockerfile to ensure\n# that go cross compilation happens on the build platform.",
+                        "start_line": 85,
+                        "end_line": 88,
+                        "path": ".github/workflows/ci.yaml",
+                        "old_comment": "# qemu is used when executing things like `apk` in the final build\n# stage which must execute on the target platform. We currently do\n# not have any CGO and care should be taken in the Dockerfile to ensure\n# that go cross compilation happens on the build platform.",
+                        "old_start_line": 85,
+                        "old_end_line": 88,
+                        "old_path": ".github/workflows/ci.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/ci.yaml#L85-L88",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/ci.yaml#L85-L88"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# alpine image doesn't support linux/riscv64",
+                        "start_line": 93,
+                        "end_line": 93,
+                        "path": ".github/workflows/ci.yaml",
+                        "old_comment": "# alpine image doesn't support linux/riscv64",
+                        "old_start_line": 93,
+                        "old_end_line": 93,
+                        "old_path": ".github/workflows/ci.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/ci.yaml#L93",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/ci.yaml#L93"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/codeql.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "# Broadly based on example Github action from\n# https://github.com/github/codeql-action#usage",
+                        "start_line": 1,
+                        "end_line": 2,
+                        "path": ".github/workflows/codeql.yaml",
+                        "old_comment": "# Broadly based on example Github action from\n# https://github.com/github/codeql-action#usage",
+                        "old_start_line": 1,
+                        "old_end_line": 2,
+                        "old_path": ".github/workflows/codeql.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/codeql.yaml#L1-L2",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/codeql.yaml#L1-L2"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions\n# https://github.com/github/codeql-action/issues/572",
+                        "start_line": 4,
+                        "end_line": 5,
+                        "path": ".github/workflows/codeql.yaml",
+                        "old_comment": "# https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions\n# https://github.com/github/codeql-action/issues/572",
+                        "old_start_line": 4,
+                        "old_end_line": 5,
+                        "old_path": ".github/workflows/codeql.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/codeql.yaml#L4-L5",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/codeql.yaml#L4-L5"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# Limit analysis to Go for now.\n# Available languages: https://docs.github.com/en/code-security/secure-coding/automatically-scanning-your-code-for-vulnerabilities-and-errors/configuring-code-scanning#changing-the-languages-that-are-analyzed",
+                        "start_line": 28,
+                        "end_line": 29,
+                        "path": ".github/workflows/codeql.yaml",
+                        "old_comment": "# Limit analysis to Go for now.\n# Available languages: https://docs.github.com/en/code-security/secure-coding/automatically-scanning-your-code-for-vulnerabilities-and-errors/configuring-code-scanning#changing-the-languages-that-are-analyzed",
+                        "old_start_line": 28,
+                        "old_end_line": 29,
+                        "old_path": ".github/workflows/codeql.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/codeql.yaml#L28-L29",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/codeql.yaml#L28-L29"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/create-release-pr.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "modified",
+                        "comment": "# v2.1.4",
+                        "start_line": 15,
+                        "end_line": 15,
+                        "path": ".github/workflows/create-release-pr.yaml",
+                        "old_comment": "# v2.1.1",
+                        "old_start_line": 15,
+                        "old_end_line": 15,
+                        "old_path": ".github/workflows/create-release-pr.yaml",
+                        "similarity": 0.875,
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/create-release-pr.yaml#L15",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/create-release-pr.yaml#L15"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/make-upgrade.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "modified",
+                        "comment": "# v2.1.4",
+                        "start_line": 13,
+                        "end_line": 13,
+                        "path": ".github/workflows/make-upgrade.yaml",
+                        "old_comment": "# v2.1.1",
+                        "old_start_line": 13,
+                        "old_end_line": 13,
+                        "old_path": ".github/workflows/make-upgrade.yaml",
+                        "similarity": 0.875,
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/make-upgrade.yaml#L13",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/make-upgrade.yaml#L13"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# Run every Monday at 10am UTC",
+                        "start_line": 4,
+                        "end_line": 4,
+                        "path": ".github/workflows/make-upgrade.yaml",
+                        "old_comment": "# Run every Monday at 10am UTC",
+                        "old_start_line": 4,
+                        "old_end_line": 4,
+                        "old_path": ".github/workflows/make-upgrade.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/make-upgrade.yaml#L4",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/make-upgrade.yaml#L4"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/previous.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "start_line": 8,
+                        "end_line": 9,
+                        "path": ".github/workflows/previous.yaml",
+                        "old_comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "old_start_line": 8,
+                        "old_end_line": 9,
+                        "old_path": ".github/workflows/previous.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/previous.yaml#L8-L9",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/previous.yaml#L8-L9"
+                    }
+                ]
+            },
+            {
+                "path": ".github/workflows/windows.yaml",
+                "language": "YAML",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "start_line": 8,
+                        "end_line": 9,
+                        "path": ".github/workflows/windows.yaml",
+                        "old_comment": "# Prevent writing to the repository using the CI token.\n# Ref: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#permissions",
+                        "old_start_line": 8,
+                        "old_end_line": 9,
+                        "old_path": ".github/workflows/windows.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/windows.yaml#L8-L9",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/windows.yaml#L8-L9"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": "# Improve performance by using D: drive.\n# C: seems to be really slow, especially for cache restores.",
+                        "start_line": 15,
+                        "end_line": 16,
+                        "path": ".github/workflows/windows.yaml",
+                        "old_comment": "# Improve performance by using D: drive.\n# C: seems to be really slow, especially for cache restores.",
+                        "old_start_line": 15,
+                        "old_end_line": 16,
+                        "old_path": ".github/workflows/windows.yaml",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/2950b70ddc69dae65e49ad1b12a134dc52f9f73a/.github/workflows/windows.yaml#L15-L16",
+                        "old_url": "https://github.com/bufbuild/buf/blob/3c62363f1dbb5791aedb92eed5156c9c043c9300/.github/workflows/windows.yaml#L15-L16"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "17cb335158ed188d9ac5532dc35c4339bf702ab2",
+        "msg": "Release v1.59.0 (#4081)",
+        "author": "buf-release-bot[bot]",
+        "coauthors": [
+            "Edward McFarlane"
+        ],
+        "date": "2025-10-20T16:47:23+01:00",
+        "files": [
+            {
+                "path": "private/buf/bufcli/bufcli.go",
+                "language": "Go",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "start_line": 1,
+                        "end_line": 13,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "old_start_line": 1,
+                        "old_end_line": 13,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/17cb335158ed188d9ac5532dc35c4339bf702ab2/private/buf/bufcli/bufcli.go#L1-L13",
+                        "old_url": "https://github.com/bufbuild/buf/blob/9c2df2f3160e330d9cddd836e2c604b23e694556/private/buf/bufcli/bufcli.go#L1-L13"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": " Version is the CLI version of buf.",
+                        "start_line": 17,
+                        "end_line": 17,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Version is the CLI version of buf.",
+                        "old_start_line": 17,
+                        "old_end_line": 17,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/17cb335158ed188d9ac5532dc35c4339bf702ab2/private/buf/bufcli/bufcli.go#L17",
+                        "old_url": "https://github.com/bufbuild/buf/blob/9c2df2f3160e330d9cddd836e2c604b23e694556/private/buf/bufcli/bufcli.go#L17"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "db2bc904e11add31f5e6d13e2a17271835f6eba8",
+        "msg": "Return to development (#4085)",
+        "author": "buf-release-bot[bot]",
+        "coauthors": [
+            "emcfarlane"
+        ],
+        "date": "2025-10-20T17:21:38+01:00",
+        "files": [
+            {
+                "path": "private/buf/bufcli/bufcli.go",
+                "language": "Go",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "start_line": 1,
+                        "end_line": 13,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Copyright 2020-2025 Buf Technologies, Inc.\n\n Licensed under the Apache License, Version 2.0 (the \"License\");\n you may not use this file except in compliance with the License.\n You may obtain a copy of the License at\n\n      http://www.apache.org/licenses/LICENSE-2.0\n\n Unless required by applicable law or agreed to in writing, software\n distributed under the License is distributed on an \"AS IS\" BASIS,\n WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n See the License for the specific language governing permissions and\n limitations under the License.",
+                        "old_start_line": 1,
+                        "old_end_line": 13,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/db2bc904e11add31f5e6d13e2a17271835f6eba8/private/buf/bufcli/bufcli.go#L1-L13",
+                        "old_url": "https://github.com/bufbuild/buf/blob/17cb335158ed188d9ac5532dc35c4339bf702ab2/private/buf/bufcli/bufcli.go#L1-L13"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": " Version is the CLI version of buf.",
+                        "start_line": 17,
+                        "end_line": 17,
+                        "path": "private/buf/bufcli/bufcli.go",
+                        "old_comment": " Version is the CLI version of buf.",
+                        "old_start_line": 17,
+                        "old_end_line": 17,
+                        "old_path": "private/buf/bufcli/bufcli.go",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/db2bc904e11add31f5e6d13e2a17271835f6eba8/private/buf/bufcli/bufcli.go#L17",
+                        "old_url": "https://github.com/bufbuild/buf/blob/17cb335158ed188d9ac5532dc35c4339bf702ab2/private/buf/bufcli/bufcli.go#L17"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "5401b58cab7c312f31d9bc504a0578c4d3802b43",
+        "msg": "Bump github.com/klauspost/compress from 1.18.0 to 1.18.1 (#4111)",
+        "author": "dependabot[bot]",
+        "coauthors": [
+            "dependabot[bot]",
+            "bufdev"
+        ],
+        "date": "2025-10-28T20:25:02+01:00",
+        "files": [
+            {
+                "path": "go.mod",
+                "language": "Unknown",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": "// indirect",
+                        "start_line": 55,
+                        "end_line": 55,
+                        "path": "go.mod",
+                        "old_comment": "// indirect",
+                        "old_start_line": 55,
+                        "old_end_line": 55,
+                        "old_path": "go.mod",
+                        "renamed": "False",
+                        "url": "https://github.com/bufbuild/buf/blob/5401b58cab7c312f31d9bc504a0578c4d3802b43/go.mod#L55",
+                        "old_url": "https://github.com/bufbuild/buf/blob/8d03d0fcb24dfd799a04ddb9afd745ab24e05230/go.mod#L55"
+                    }
+                ]
+            }
+        ]
+    }
+]

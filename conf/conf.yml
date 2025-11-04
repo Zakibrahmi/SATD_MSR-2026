@@ -1,0 +1,7 @@
+### repos of result
+
+dataset: "./dataset/final_top10_repos.csv"
+respos_clone: "./repos/clones/"
+results: "./results/"
+languages: [".java", ".py", ".yaml", ".yml", ".js", ".rb", ".go", ".cs", ".ts", "Dockerfile"]
+builders: [".toml", ".mod", ".sum", ".json", ".lock", ".xml"]

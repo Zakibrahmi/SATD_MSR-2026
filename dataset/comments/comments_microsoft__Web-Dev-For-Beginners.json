@@ -1,0 +1,80 @@
+[
+    {
+        "hash": "300e8ae6d8cca47d7678b6b4ccd590411812cbcd",
+        "msg": "Update 10-ai-framework-project/code/python/app-chat.py",
+        "author": "Lee Stott",
+        "coauthors": [
+            "Copilot"
+        ],
+        "date": "2025-10-11T11:45:28+01:00",
+        "files": [
+            {
+                "path": "10-ai-framework-project/code/python/app-chat.py",
+                "language": "Python",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": " works",
+                        "start_line": 17,
+                        "end_line": 17,
+                        "path": "10-ai-framework-project/code/python/app-chat.py",
+                        "old_comment": " works",
+                        "old_start_line": 17,
+                        "old_end_line": 17,
+                        "old_path": "10-ai-framework-project/code/python/app-chat.py",
+                        "renamed": "False",
+                        "url": "https://github.com/microsoft/Web-Dev-For-Beginners/blob/300e8ae6d8cca47d7678b6b4ccd590411812cbcd/10-ai-framework-project/code/python/app-chat.py#L17",
+                        "old_url": "https://github.com/microsoft/Web-Dev-For-Beginners/blob/64ab92730c6e44fb045071617cbde86e712e1a6b/10-ai-framework-project/code/python/app-chat.py#L17"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "hash": "8db818c8175459cb442b81a6d4b692917323c082",
+        "msg": "Update 10-ai-framework-project/code/python/app.py",
+        "author": "Lee Stott",
+        "coauthors": [
+            "Copilot"
+        ],
+        "date": "2025-10-11T11:46:04+01:00",
+        "files": [
+            {
+                "path": "10-ai-framework-project/code/python/app.py",
+                "language": "Python",
+                "change_type": "MODIFY",
+                "comments": [
+                    {
+                        "state": "unchanged",
+                        "comment": " pip install -qU \"langchain[openai]\"",
+                        "start_line": 1,
+                        "end_line": 1,
+                        "path": "10-ai-framework-project/code/python/app.py",
+                        "old_comment": " pip install -qU \"langchain[openai]\"",
+                        "old_start_line": 1,
+                        "old_end_line": 1,
+                        "old_path": "10-ai-framework-project/code/python/app.py",
+                        "renamed": "False",
+                        "url": "https://github.com/microsoft/Web-Dev-For-Beginners/blob/8db818c8175459cb442b81a6d4b692917323c082/10-ai-framework-project/code/python/app.py#L1",
+                        "old_url": "https://github.com/microsoft/Web-Dev-For-Beginners/blob/300e8ae6d8cca47d7678b6b4ccd590411812cbcd/10-ai-framework-project/code/python/app.py#L1"
+                    },
+                    {
+                        "state": "unchanged",
+                        "comment": " works",
+                        "start_line": 12,
+                        "end_line": 12,
+                        "path": "10-ai-framework-project/code/python/app.py",
+                        "old_comment": " works",
+                        "old_start_line": 12,
+                        "old_end_line": 12,
+                        "old_path": "10-ai-framework-project/code/python/app.py",
+                        "renamed": "False",
+                        "url": "https://github.com/microsoft/Web-Dev-For-Beginners/blob/8db818c8175459cb442b81a6d4b692917323c082/10-ai-framework-project/code/python/app.py#L12",
+                        "old_url": "https://github.com/microsoft/Web-Dev-For-Beginners/blob/300e8ae6d8cca47d7678b6b4ccd590411812cbcd/10-ai-framework-project/code/python/app.py#L12"
+                    }
+                ]
+            }
+        ]
+    }
+]
