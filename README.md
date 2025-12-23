@@ -14,8 +14,7 @@ This repository contains scripts and artifacts used to extract, track, and analy
   Identifies SATD instances from the list of commits produced by `identify_SATD_comments.py`.
 
 - **`comments_new_introduced.py`**  
-  Extracts newly introduced comments, which are then used by `identify_SATD_patch.py` to identify **newly introduced SATD**.
-
+  Extracts newly introduced comments, which are then used by `identify_SATD_patch.py` to identify **newly introduced SATD**. 
 ---
 
 ### Research Questions
