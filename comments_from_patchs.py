@@ -75,7 +75,7 @@ def filter_patch_code(diff_text):
             continue
 
         # Context lines → keep as-is
-        output_lines.append(line)
+        #output_lines.append(line)
 
     # Join lines as original formatted source
     return "\n".join(output_lines)
@@ -92,14 +92,17 @@ def extarct_comment(path:str, path_output:str, authors=None):
         data = json.load(f)
     
     extracted_data = []
-    for filename, commits in list(data.items())[:3000]:
-       
+    
+    for filename, commits in list(data.items()):
+        print(len(commits))
+        s=0
         for commit in commits:
+           
             author_name = commit['commit']['author']['name']
             auhor_email = commit['commit']['author']['email']
             if not is_ai_author(author_name, auhor_email):
                 continue
-        
+           
             # Only include if author contains any agent keyword
             #if not any(keyword.lower() in author_name.lower() for keyword in agent_keywords):
             #    continue  # Skip if no agent keyword found
@@ -107,6 +110,7 @@ def extarct_comment(path:str, path_output:str, authors=None):
            
             # Check if 'files' key exists and has data
             if 'files' in commit and commit['files']:
+               
                 for file_info in commit['files']:
                     filename = file_info.get('filename', '').lower()
 
@@ -125,7 +129,7 @@ def extarct_comment(path:str, path_output:str, authors=None):
                 'author': commit['commit']['author']['name'],
                 'html_url': commit['html_url'],
                 'message':commit['commit']['message'],
-                'coauthors':get_ai_coauthors(commit['commit']['message']), # Array of co-authors
+                'coauthors':get_coauthors(commit['commit']['message']), # Array of co-authors
                 'files': extracted_files
             })
           
@@ -133,15 +137,15 @@ def extarct_comment(path:str, path_output:str, authors=None):
     comment_urls = []   
     
     for com in extracted_data:
-        print(len(com['files']))   
+           
         for file in com['files']:
             file_name = file['filename']
             patch = file['patch']
-            
+           
             raw = extractor.extract_comments_form_anyFile(file_name, filter_patch_code(patch))
             for comment in raw:
                 comment_urls.append({"comment":comment['comment'], 'url': file['blod_url'],'sha': com['sha'], 'author':com['author'], 'coauthors':com['coauthors']} )
-        
+            
         # Create DataFrame
     df = pd.DataFrame(comment_urls)
 
@@ -149,17 +153,23 @@ def extarct_comment(path:str, path_output:str, authors=None):
     df.to_csv(path_output, index=False, encoding='utf-8')
 
     print(f"CSV file created with {len(df)} entries")
-    print("Columns:", df.columns.tolist())
+    #print("Columns:", df.columns.tolist())
   
 if __name__ == "__main__":
+   
 
+    patch = "@@ -3,6 +3,7 @@\ncontext\n-old line\n+new line\n+// comment\n"
+
+    print(filter_patch_code(patch))
+    """
     path_input = './dataset/scope/'
-    path_output = './dataset/comments/patchs/'
+    #path_output = './dataset/comments/patchs/Agent/autre2'
+    path_output = './RQ1/comments/'
     #path_output = './dataset/comments/extracted_comments_urls.csv'
 
-    target_folders = ["Claude_Code", "Copilot", "Cursor", "OpenAI_Codex"]
+    target_folders = ["Claude_Code",  "Cursor", "OpenAI_Codex","Devin", "Copilot"]
     #agent_authors = ["Claude", "Copilot", "Cursor", "Devin", "OpenAI", "Codex"]
-    #target_folders = ["Devin"]
+    #target_folders = ["Copilot"]
     for folder in target_folders:
         folder_path = os.path.join(path_input, folder)
         original_file = f"{folder_path}/pr_commit_details.json"
@@ -168,3 +178,4 @@ if __name__ == "__main__":
             new_filename = f"pr_commit_details_{folder}.csv"
             new_file_path = os.path.join(path_output, new_filename)
             extarct_comment(original_file, new_file_path)
+    """

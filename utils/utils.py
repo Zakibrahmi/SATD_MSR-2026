@@ -175,12 +175,12 @@ from pydriller import Repository
 
 # Define known AI agent signatures
 AGENT_KEYWORDS = [
-    "copilot", "github-copilot", "copilot-swe-agent",
-    "cursor", "cursor-ai", "cursorbot",
-    "claude", "anthropic",
-    "devin", "devin-ai",
-    "openai", "codex",
-    "Montreal", "MontrealAI",
+    "copilot", "github-copilot", "copilot-swe-agent", "copilot-swe-agent[bot]",
+    "cursor", "cursor-ai", "cursor[bot]", "claude[bot]", "cursor ai",
+    "claude", "Claude Code", "anthropic", "Cursor Agent", "devin-ai-integration[bot]",
+    "devin", "devin ai",
+    "openai", "codex", "codex[bot]",
+    "Montreal", "Montreal.AI",
     "dependabot", "swe-agent", "autogen",
     "[bot]"
 ]
@@ -234,6 +234,51 @@ def get_ai_coauthors(message):
 
     return ai_coauthors
 
+def get_Human_coauthors(message):
+    """
+    Extract AI co-authors from commit message.
+    Returns a list of Human co-author names (empty list if none).
+    
+    Looks for lines like:
+      Co-authored-by: <human name> <email>
+    """
+    if not message:
+        return []
+
+    msg = message.lower()
+    # Find all Co-authored-by: NAME <email>
+    coauthor_lines = re.findall(r'co-authored-by:\s*([^\n<]+)', msg)
+
+    human_coauthors = []
+    for name in coauthor_lines:
+        name_clean = name.strip()
+        if not any(agent in name_clean for agent in AGENT_KEYWORDS):
+            human_coauthors.append(name_clean)
+
+    return human_coauthors
+
+
+def get_coauthors(message):
+    """
+    Extract co-authors (human or AI) from commit message.
+    Returns a list of AI co-author names (empty list if none).
+    
+    Looks for lines like:
+      Co-authored-by: copilot-swe-agent[bot] <email>
+    """
+    if not message:
+        return []
+
+    msg = message.lower()
+    # Find all Co-authored-by: NAME <email>
+    coauthor_lines = re.findall(r'co-authored-by:\s*([^\n<]+)', msg)
+
+    coauthors = []
+    for name in coauthor_lines:
+        name_clean = name.strip()
+        coauthors.append(name_clean)
+
+    return coauthors
 
 
 

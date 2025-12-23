@@ -4,10 +4,12 @@ venv/
 ENV/
 
 # Your datasets subfolder
-dataset/scope/
+dataset/
 
 # Your repos folder
 repos/
+json/
+agentic_categorization/
 
 # Common Python junk
 __pycache__/

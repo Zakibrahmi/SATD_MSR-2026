@@ -195,14 +195,15 @@ def main(
             "sha": r.get("sha", ""),
             "author": r.get("author", ""),
             "coauthors": r.get("coauthors", ""),
+            "date": r.get("date", ""),
             }
             (satd_rows if row["label"] == "SATD" else nonsatd_rows).append(row)
 
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    satd_csv = out_dir / "All_SATD_comments.xlsx"
-    nonsatd_csv = out_dir / "All_non_SATD_comments.xlsx"
-    headers = ["comment", "label", "url", "sha", "author", "coauthors"]
+    satd_csv = out_dir /  "SATD_Human.xlsx"
+    nonsatd_csv = out_dir /  "non_SATD_Human.xlsx"
+    headers = ["comment", "label", "url", "sha", "author", "coauthors", "date"]
 
     # Convert lists of dicts to DataFrames
     df_satd = pd.DataFrame(satd_rows, columns=headers)
@@ -228,7 +229,8 @@ def main(
 
 if __name__ == "__main__":
 
-    comments_dir = Path(root) / "dataset" / "comments" / "patchs"
+    #comments_dir = Path(root) / "dataset" / "comments" / "patchs" / "Agent" / "autre2"
+    comments_dir = Path(root) / "RQ2" / "Track" / "human" 
     keywords_list = root / "dataset" / "keywords_list.txt"
     #html_url_repo = pd.read_csv(root + '/Dataset/3out.csv', header=None)
 
@@ -248,7 +250,7 @@ if __name__ == "__main__":
     
     satd_path, nonsatd_path, n_satd, n_non, n_total = main(
         inputs=files,
-        out_dir="./dataset/SATD/patchs",
+        out_dir="./RQ2/SATD/Human",
         keywords_debt=keywords_debt
     )
     print(f"Wrote {n_total} rows  →  {satd_path} (SATD: {n_satd})  |  {nonsatd_path} (non-SATD: {n_non})")
