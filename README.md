@@ -36,5 +36,4 @@ This repository contains scripts and artifacts used to extract, track, and analy
 ### Notes
 
 - All scripts are designed to support reproducible analysis.
-- Generated figures are exported in **PDF format** for publication-ready quality.
 - The repository focuses on a **comparative analysis of AI-generated vs. human-authored SATD**.
